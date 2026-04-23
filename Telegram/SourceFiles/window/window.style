@@ -12,10 +12,10 @@ using "boxes/boxes.style"; // UserpicButton
 
 windowMinWidth: 380px;
 windowMinHeight: 480px;
-windowDefaultWidth: 800px;
-windowDefaultHeight: 600px;
-windowBigDefaultWidth: 1024px;
-windowBigDefaultHeight: 768px;
+windowDefaultWidth: 1280px;
+windowDefaultHeight: 720px;
+windowBigDefaultWidth: 1440px;
+windowBigDefaultHeight: 900px;
 
 columnMinimalWidthLeft: 260px;
 columnMaximalWidthLeft: 540px;
@@ -85,8 +85,8 @@ notifyFadeRight: icon {{ "fade_horizontal", notificationBg }};
 titleUnreadCounterTop: 6px;
 titleUnreadCounterRight: 35px;
 
-mainMenuWidth: 274px;
-mainMenuCoverHeight: 134px;
+mainMenuWidth: 320px;
+mainMenuCoverHeight: 156px;
 mainMenuUserpicLeft: 24px;
 mainMenuUserpicTop: 20px;
 mainMenuUserpic: UserpicButton(defaultUserpicButton) {
@@ -103,7 +103,7 @@ mainMenuCloudButton: IconButton {
 	iconPosition: point(22px, 22px);
 }
 mainMenuCloudSize: 32px;
-mainMenuResetScaleFont: font(20px semibold);
+mainMenuResetScaleFont: font(20px);
 mainMenuResetScaleLeft: 36px;
 mainMenuResetScaleRight: 12px;
 mainMenuResetScaleTop: 2px;
@@ -117,9 +117,9 @@ mainMenuFooterHeightMin: 80px;
 mainMenu: Menu(defaultMenu) {
 	itemFg: windowBoldFg;
 	itemFgOver: windowBoldFgOver;
-	itemStyle: semiboldTextStyle;
+	itemStyle: defaultTextStyle;
 	itemIconPosition: point(26px, 8px);
-	itemPadding: margins(76px, 13px, 28px, 13px);
+	itemPadding: margins(76px, 18px, 28px, 18px);
 	itemToggle: Toggle(defaultMenuToggle) {
 		toggledFg: mainMenuCoverBg;
 	}
@@ -129,8 +129,8 @@ mainMenu: Menu(defaultMenu) {
 	itemToggleShift: 11px;
 }
 mainMenuButton: SettingsButton(defaultSettingsButton) {
-	style: semiboldTextStyle;
-	padding: margins(61px, 11px, 20px, 9px);
+	style: defaultTextStyle;
+	padding: margins(61px, 16px, 20px, 14px);
 	toggleSkip: 19px;
 	iconLeft: 21px;
 }
