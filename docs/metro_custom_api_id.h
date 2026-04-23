@@ -1,0 +1,4 @@
+#pragma once
+
+#define TDESKTOP_API_ID 0
+#define TDESKTOP_API_HASH "PASTE_YOUR_API_HASH_HERE"
